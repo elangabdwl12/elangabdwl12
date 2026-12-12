@@ -6,52 +6,50 @@ I'm **Elang**, an **Informatics Engineering undergraduate** with a strong intere
 
 I build web applications from frontend to backend, using **AI as my development partner** for planning, implementing features, and testing.
 
--  **Studying:** Informatics Engineering (Bachelor's degree)
--  **Focus:** Full-stack web applications
--  **Workflow:** AI-assisted development with Claude
--  **Mindset:** Ready to learn whatever language, framework, or tool a project needs
--  **Goal:** Contributing to international software projects through remote work
+- **Studying:** Informatics Engineering (Bachelor's degree)
+- **Focus:** Full-stack web applications
+- **Workflow:** AI-assisted development with Claude
+- **Mindset:** Ready to learn whatever language, framework, or tool a project needs
+- **Goal:** Contributing to international software projects through remote work
 
 <div align="center">
 
- **Plan** &nbsp;→&nbsp;  **Build** &nbsp;→&nbsp;  **Test**
+**Plan** &nbsp;→&nbsp; **Build** &nbsp;→&nbsp; **Test**
 
 </div>
 
-##  Tech Stack
-
-Technologies I use in AI-assisted development:
+## Tech Stack
 
 <div align="center">
-<table>
-  <tr>
-    <td><b> Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=js,ts,py,php&theme=dark" alt="JavaScript, TypeScript, Python, PHP" /></td>
-  </tr>
-  <tr>
-    <td><b> Frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap&theme=dark" alt="HTML, CSS, React, Tailwind CSS, Bootstrap" /></td>
-  </tr>
-  <tr>
-    <td><b> Backend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=nodejs,laravel&theme=dark" alt="Node.js, Laravel" /></td>
-  </tr>
-  <tr>
-    <td><b> Database</b></td>
-    <td><img src="https://skillicons.dev/icons?i=mysql,supabase&theme=dark" alt="MySQL, Supabase" /></td>
-  </tr>
-  <tr>
-    <td><b> Tools</b></td>
-    <td><img src="https://skillicons.dev/icons?i=git,github&theme=dark" alt="Git, GitHub" /></td>
-  </tr>
-  ###  Currently Exploring
+
+### Languages
+
+<img src="https://skillicons.dev/icons?i=js,ts,py,php&theme=dark" height="60" alt="JavaScript, TypeScript, Python, PHP" />
+
+### Frontend
+
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,vite,tailwind,bootstrap&theme=dark" height="60" alt="HTML, CSS, React, Next.js, Vite, Tailwind CSS, Bootstrap" />
+
+### Backend
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,laravel&theme=dark" height="60" alt="Node.js, Express, Laravel" />
+
+### Database
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,supabase,firebase&theme=dark" height="60" alt="MySQL, PostgreSQL, MongoDB, Supabase, Firebase" />
+
+### Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,npm,postman,figma,vercel&theme=dark" height="60" alt="Git, GitHub, VS Code, npm, Postman, Figma, Vercel" />
+
+### Currently Exploring
 
 <img src="https://skillicons.dev/icons?i=java,cpp,go,kotlin,dart,flutter,vue,django,flask,fastapi,redis,docker,linux,aws,tensorflow,pytorch&theme=dark&perline=8" height="130" alt="Java, C++, Go, Kotlin, Dart, Flutter, Vue, Django, Flask, FastAPI, Redis, Docker, Linux, AWS, TensorFlow, PyTorch" />
-  <tr>
-    <td><b> AI</b></td>
-    <td><img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" /></td>
-  </tr>
-</table>
+
+### AI
+
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" height="40" alt="Claude" />
+
 </div>
 
 <!-- Featured Projects menyusul -->
