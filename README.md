@@ -14,7 +14,7 @@ I build web applications from frontend to backend, using **AI as my development 
 
 <div align="center">
 
- **Plan** &nbsp;→&nbsp; 🛠️ **Build** &nbsp;→&nbsp; 🧪 **Test**
+ **Plan** &nbsp;→&nbsp;  **Build** &nbsp;→&nbsp;  **Test**
 
 </div>
 
