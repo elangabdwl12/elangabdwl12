@@ -54,4 +54,4 @@ I build web applications from frontend to backend, using **AI as my development 
 
 <!-- Featured Projects menyusul -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:06B6D4&height=120&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=20262E&height=120&section=footer" width="100%" alt="" />
