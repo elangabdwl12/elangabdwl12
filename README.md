@@ -25,7 +25,7 @@ Technologies I use in AI-assisted development:
 <div align="center">
 <table>
   <tr>
-    <td><b>💬 Languages</b></td>
+    <td><b> Languages</b></td>
     <td><img src="https://skillicons.dev/icons?i=js,ts,py,php&theme=dark" alt="JavaScript, TypeScript, Python, PHP" /></td>
   </tr>
   <tr>
