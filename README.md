@@ -44,6 +44,9 @@ Technologies I use in AI-assisted development:
     <td><b> Tools</b></td>
     <td><img src="https://skillicons.dev/icons?i=git,github&theme=dark" alt="Git, GitHub" /></td>
   </tr>
+  ###  Currently Exploring
+
+<img src="https://skillicons.dev/icons?i=java,cpp,go,kotlin,dart,flutter,vue,django,flask,fastapi,redis,docker,linux,aws,tensorflow,pytorch&theme=dark&perline=8" height="130" alt="Java, C++, Go, Kotlin, Dart, Flutter, Vue, Django, Flask, FastAPI, Redis, Docker, Linux, AWS, TensorFlow, PyTorch" />
   <tr>
     <td><b> AI</b></td>
     <td><img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" /></td>
