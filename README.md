@@ -1,10 +1,4 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:06B6D4&height=220&section=header&text=Elang%20Abdul%20Wali&fontSize=50&fontColor=ffffff&fontAlignY=36&desc=Informatics%20Engineering%20Student&descSize=18&descAlignY=56&animation=fadeIn" width="100%" alt="Elang Abdul Wali, Informatics Engineering Student" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Development;Exploring+Artificial+Intelligence;AI-assisted+Development;Open+to+Remote+Opportunities" alt="Full-Stack Web Development, Artificial Intelligence, open to remote opportunities" />
-
-</div>
+<img src="https://raw.githubusercontent.com/elangabdwl12/elangabdwl12/main/header.svg" width="100%" alt="Elang Abdul Wali, Informatics Engineering Student" />
 
 ## 👨‍💻 About Me
 
@@ -18,7 +12,13 @@ const elang = {
 };
 ```
 
-I build web applications from frontend to backend, using AI as a development assistant for planning, feature implementation, and testing.
+<table>
+  <tr>
+    <td width="33%" align="center"><h3>🎨 Frontend</h3>Building the web interfaces<br>people interact with</td>
+    <td width="33%" align="center"><h3>⚙️ Backend</h3>Connecting the logic<br>behind each web app</td>
+    <td width="33%" align="center"><h3>🤖 AI-Assisted</h3>Planning, implementing,<br>and testing features</td>
+  </tr>
+</table>
 
 ## 🛠️ Tech Stack
 
