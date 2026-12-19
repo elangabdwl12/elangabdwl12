@@ -32,7 +32,7 @@ I build web applications from frontend to backend, using **AI as my development 
 
 ### Backend
 
-<img src="https://skillicons.dev/icons?i=nodejs,nextjs,express,laravel&theme=dark" height="60" alt="Node.js, Express, Laravel" />
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,laravel&theme=dark" height="60" alt="Node.js, Nest.js, Express, Laravel" />
 
 ### Database
 
