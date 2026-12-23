@@ -1,7 +1,5 @@
 <div align="center">
 
-# Elang Abdul Wali
-
 **Full-Stack Developer (AI-driven workflow)**<br>
 Creatively minded, turning ideas into reality.
 
