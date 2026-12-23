@@ -11,7 +11,7 @@ I'm Elang, an Informatics Engineering student who builds complete web apps with 
 
 ### Socials
 
-<p><a href="https://www.instagram.com/elangabdwl12"><img src="https://skillicons.dev/icons?i=instagram" height="48" alt="Instagram" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/elang-abdul-wali/"><img src="https://skillicons.dev/icons?i=linkedin" height="48" alt="LinkedIn" /></a></p>
+<p><a href="https://www.instagram.com/elangabdwl12"><img src="https://skillicons.dev/icons?i=instagram" height="48" alt="Instagram" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/elangabdwl12/"><img src="https://skillicons.dev/icons?i=linkedin" height="48" alt="LinkedIn" /></a></p>
 
 ### Tech stack
 
