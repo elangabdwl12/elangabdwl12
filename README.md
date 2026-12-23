@@ -1,37 +1,50 @@
-<img src="https://raw.githubusercontent.com/elangabdwl12/elangabdwl12/main/header.svg" width="100%" alt="Elang Abdul Wali, Informatics Engineering Student" />
+<div align="center">
 
-### Full-Stack Developer (AI-driven workflow)
+# Elang Abdul Wali
 
-AI-driven and creatively minded, turning ideas into reality.
+**Full-Stack Developer (AI-driven workflow)**<br>
+Creatively minded, turning ideas into reality.
 
-I use AI to build complete web apps faster. AI writes most of the code. I decide what to build, direct the work, and test the result. I study Informatics Engineering at Universitas Pamulang, Indonesia (UTC+7), and I am open to remote work.
+### About me
 
-## Projects
+I'm Elang, an Informatics Engineering student who builds complete web apps with AI. I decide what to build, direct the work, and test the result. AI writes most of the code, which lets me turn an idea into a working product faster.
 
-All projects are online. Pick a demo account on the login page, no sign-up needed.
+### Projects
 
-**[FlowMind](https://github.com/elangabdwl12/FlowMind)**: AI workflow automation<br>
-Connect steps on a canvas. AI reads each message, and your rules decide where it goes.<br>
-[Live demo](https://flowmind-elangabdwl12.vercel.app) · [Code](https://github.com/elangabdwl12/FlowMind) · AI is simulated in the demo
+**FlowMind**, AI workflow automation<br>
+AI reads each message, and your rules decide where it goes.<br>
+[Live demo](https://flowmind-elangabdwl12.vercel.app) · [Code](https://github.com/elangabdwl12/FlowMind)
 
-**[TaskFlow](https://github.com/elangabdwl12/TaskFlow)**: project management<br>
-Kanban boards, team discussion, and a dashboard that shows what is late.<br>
-[Live demo](https://taskflow-elangabdwl12.vercel.app) · [Code](https://github.com/elangabdwl12/TaskFlow) · In Indonesian
+**TaskFlow**, project management<br>
+Kanban, team discussion, and a dashboard that shows what is late.<br>
+[Live demo](https://taskflow-elangabdwl12.vercel.app) · [Code](https://github.com/elangabdwl12/TaskFlow)
 
-**[NexCRM](https://github.com/elangabdwl12/NexCRM)**: CRM for sales teams<br>
-Track leads through a sales pipeline, send invoices, and follow monthly revenue.<br>
-[Live demo](https://nexcrm-elangabdwl12.vercel.app) · [Code](https://github.com/elangabdwl12/NexCRM) · In Indonesian
+**NexCRM**, CRM for sales teams<br>
+Sales pipeline, invoices, and monthly revenue in one place.<br>
+[Live demo](https://nexcrm-elangabdwl12.vercel.app) · [Code](https://github.com/elangabdwl12/NexCRM)
 
-## How I work with AI
+### Tech stack
 
-| Step | What I do | What AI does |
-| --- | --- | --- |
-| **Plan** | Define the problem, the users, and the features | Suggests an architecture and its trade-offs |
-| **Build** | Choose the stack and design direction, and ask for changes | Writes most of the code and the tests |
-| **Test** | Try each stage and decide when it is ready | Finds and fixes bugs, and drafts the documentation |
+<p><img src="https://skillicons.dev/icons?i=ts,react,vite,tailwind,nestjs,nodejs,postgres,prisma,githubactions,vercel&theme=dark" height="48" alt="TypeScript, React, Vite, Tailwind CSS, NestJS, Node.js, PostgreSQL, Prisma, GitHub Actions, Vercel" /></p>
 
-My main AI tool is Claude. Every project has unit tests, end-to-end tests, and automatic checks on each push.
+### How I work
 
-## Tech stack
+**Plan:** I define the problem, the users, and the features. AI suggests the architecture.<br>
+**Build:** I set the direction and ask for changes. AI writes most of the code.<br>
+**Test:** I try each stage and decide when it is ready. AI finds and fixes bugs.
 
-TypeScript · React · Vite · Tailwind CSS · NestJS · Node.js · PostgreSQL · Prisma · GitHub Actions · Vercel
+### Education
+
+Bachelor's degree in Informatics Engineering, Universitas Pamulang (in progress)
+
+### Location
+
+Indonesia (UTC+7), open to remote work worldwide
+
+### Socials
+
+**Email:** [elangabdulwali12@gmail.com](mailto:elangabdulwali12@gmail.com)<br>
+**Instagram:** [@elangabdwl12](https://www.instagram.com/elangabdwl12)
+
+</div>
+
