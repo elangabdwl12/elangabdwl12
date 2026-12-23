@@ -9,6 +9,10 @@ Creatively minded, turning ideas into reality.
 
 I'm Elang, an Informatics Engineering student who builds complete web apps with AI. I decide what to build, direct the work, and test the result. AI writes most of the code, which lets me turn an idea into a working product faster.
 
+### Socials
+
+<p><a href="https://www.instagram.com/elangabdwl12"><img src="https://skillicons.dev/icons?i=instagram" height="48" alt="Instagram" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/elang-abdul-wali-11004b395/"><img src="https://skillicons.dev/icons?i=linkedin" height="48" alt="LinkedIn" /></a></p>
+
 ### Projects
 
 **FlowMind**, AI workflow automation<br>
@@ -41,10 +45,4 @@ Bachelor's degree in Informatics Engineering, Universitas Pamulang (in progress)
 
 Indonesia (UTC+7), open to remote work worldwide
 
-### Socials
-
-**Email:** [elangabdulwali12@gmail.com](mailto:elangabdulwali12@gmail.com)<br>
-**Instagram:** [@elangabdwl12](https://www.instagram.com/elangabdwl12)
-
 </div>
-
