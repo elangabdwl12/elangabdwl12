@@ -1,57 +1,37 @@
 <img src="https://raw.githubusercontent.com/elangabdwl12/elangabdwl12/main/header.svg" width="100%" alt="Elang Abdul Wali, Informatics Engineering Student" />
 
-## About Me
+### Full-Stack Developer (AI-driven workflow)
 
-I'm **Elang**, an **Informatics Engineering undergraduate** with a strong interest in **Web Development**, **Artificial Intelligence**, and **Full-Stack Development**.
+AI-driven and creatively minded, turning ideas into reality.
 
-I build web applications from frontend to backend, using **AI as my development partner** for planning, implementing features, and testing.
+I use AI to build complete web apps faster. AI writes most of the code. I decide what to build, direct the work, and test the result. I study Informatics Engineering at Universitas Pamulang, Indonesia (UTC+7), and I am open to remote work.
 
-- **Studying:** Informatics Engineering (Bachelor's degree)
-- **Focus:** Full-stack web applications
-- **Workflow:** AI-assisted development with Claude
-- **Mindset:** Ready to learn whatever language, framework, or tool a project needs
-- **Goal:** Contributing to international software projects through remote work
+## Projects
 
-<div align="center">
+All projects are online. Pick a demo account on the login page, no sign-up needed.
 
-**Plan** &nbsp;→&nbsp; **Build** &nbsp;→&nbsp; **Test**
+**[FlowMind](https://github.com/elangabdwl12/FlowMind)**: AI workflow automation<br>
+Connect steps on a canvas. AI reads each message, and your rules decide where it goes.<br>
+[Live demo](https://flowmind-elangabdwl12.vercel.app) · [Code](https://github.com/elangabdwl12/FlowMind) · AI is simulated in the demo
 
-</div>
+**[TaskFlow](https://github.com/elangabdwl12/TaskFlow)**: project management<br>
+Kanban boards, team discussion, and a dashboard that shows what is late.<br>
+[Live demo](https://taskflow-elangabdwl12.vercel.app) · [Code](https://github.com/elangabdwl12/TaskFlow) · In Indonesian
 
-## Tech Stack
+**[NexCRM](https://github.com/elangabdwl12/NexCRM)**: CRM for sales teams<br>
+Track leads through a sales pipeline, send invoices, and follow monthly revenue.<br>
+[Live demo](https://nexcrm-elangabdwl12.vercel.app) · [Code](https://github.com/elangabdwl12/NexCRM) · In Indonesian
 
-<div align="center">
+## How I work with AI
 
-### Languages
+| Step | What I do | What AI does |
+| --- | --- | --- |
+| **Plan** | Define the problem, the users, and the features | Suggests an architecture and its trade-offs |
+| **Build** | Choose the stack and design direction, and ask for changes | Writes most of the code and the tests |
+| **Test** | Try each stage and decide when it is ready | Finds and fixes bugs, and drafts the documentation |
 
-<img src="https://skillicons.dev/icons?i=js,ts,py,php&theme=dark" height="60" alt="JavaScript, TypeScript, Python, PHP" />
+My main AI tool is Claude. Every project has unit tests, end-to-end tests, and automatic checks on each push.
 
-### Frontend
+## Tech stack
 
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,vite,tailwind,bootstrap&theme=dark" height="60" alt="HTML, CSS, React, Next.js, Vite, Tailwind CSS, Bootstrap" />
-
-### Backend
-
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,laravel&theme=dark" height="60" alt="Node.js, Nest.js, Express, Laravel" />
-
-### Database
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,supabase,firebase&theme=dark" height="60" alt="MySQL, PostgreSQL, MongoDB, Supabase, Firebase" />
-
-### Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,npm,postman,figma,vercel&theme=dark" height="60" alt="Git, GitHub, VS Code, npm, Postman, Figma, Vercel" />
-
-### Currently Exploring
-
-<img src="https://skillicons.dev/icons?i=java,cpp,go,kotlin,dart,flutter,vue,django,flask,fastapi,redis,docker,linux,aws,tensorflow,pytorch&theme=dark&perline=8" height="130" alt="Java, C++, Go, Kotlin, Dart, Flutter, Vue, Django, Flask, FastAPI, Redis, Docker, Linux, AWS, TensorFlow, PyTorch" />
-
-### AI
-
-<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" height="40" alt="Claude" />
-
-</div>
-
-<!-- Featured Projects menyusul -->
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=20262E&height=120&section=footer" width="100%" alt="" />
+TypeScript · React · Vite · Tailwind CSS · NestJS · Node.js · PostgreSQL · Prisma · GitHub Actions · Vercel
