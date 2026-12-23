@@ -13,28 +13,6 @@ I'm Elang, an Informatics Engineering student who builds complete web apps with 
 
 <p><a href="https://www.instagram.com/elangabdwl12"><img src="https://skillicons.dev/icons?i=instagram" height="48" alt="Instagram" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/elang-abdul-wali-11004b395/"><img src="https://skillicons.dev/icons?i=linkedin" height="48" alt="LinkedIn" /></a></p>
 
-### Projects
-
-<table align="center">
-<tr>
-<td align="center" width="33%"><br>
-<a href="https://flowmind-elangabdwl12.vercel.app"><img src="https://raw.githubusercontent.com/elangabdwl12/FlowMind/main/frontend/public/favicon.svg" width="72" height="72" alt="FlowMind logo" /></a><br><br>
-<b>FlowMind</b><br>AI workflow automation<br><br>
-<a href="https://flowmind-elangabdwl12.vercel.app">Live demo</a> · <a href="https://github.com/elangabdwl12/FlowMind">Code</a><br><br>
-</td>
-<td align="center" width="33%"><br>
-<a href="https://taskflow-elangabdwl12.vercel.app"><img src="https://raw.githubusercontent.com/elangabdwl12/TaskFlow/main/frontend/public/favicon.svg" width="72" height="72" alt="TaskFlow logo" /></a><br><br>
-<b>TaskFlow</b><br>Project management<br><br>
-<a href="https://taskflow-elangabdwl12.vercel.app">Live demo</a> · <a href="https://github.com/elangabdwl12/TaskFlow">Code</a><br><br>
-</td>
-<td align="center" width="33%"><br>
-<a href="https://nexcrm-elangabdwl12.vercel.app"><img src="https://raw.githubusercontent.com/elangabdwl12/NexCRM/main/frontend/public/favicon.svg" width="72" height="72" alt="NexCRM logo" /></a><br><br>
-<b>NexCRM</b><br>CRM for sales teams<br><br>
-<a href="https://nexcrm-elangabdwl12.vercel.app">Live demo</a> · <a href="https://github.com/elangabdwl12/NexCRM">Code</a><br><br>
-</td>
-</tr>
-</table>
-
 ### Tech stack
 
 <p><img src="https://skillicons.dev/icons?i=ts,react,vite,tailwind,nestjs,nodejs,postgres,prisma,githubactions,vercel&theme=dark" height="48" alt="TypeScript, React, Vite, Tailwind CSS, NestJS, Node.js, PostgreSQL, Prisma, GitHub Actions, Vercel" /></p>
@@ -52,5 +30,10 @@ Bachelor's degree in Informatics Engineering, Universitas Pamulang (in progress)
 ### Location
 
 Indonesia (UTC+7), open to remote work worldwide
+
+### Projects
+
+My projects are pinned below. Each one has a live demo you can open without signing up.<br>
+↓
 
 </div>
