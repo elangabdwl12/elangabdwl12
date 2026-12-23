@@ -15,17 +15,25 @@ I'm Elang, an Informatics Engineering student who builds complete web apps with 
 
 ### Projects
 
-**FlowMind**, AI workflow automation<br>
-AI reads each message, and your rules decide where it goes.<br>
-[Live demo](https://flowmind-elangabdwl12.vercel.app) · [Code](https://github.com/elangabdwl12/FlowMind)
-
-**TaskFlow**, project management<br>
-Kanban, team discussion, and a dashboard that shows what is late.<br>
-[Live demo](https://taskflow-elangabdwl12.vercel.app) · [Code](https://github.com/elangabdwl12/TaskFlow)
-
-**NexCRM**, CRM for sales teams<br>
-Sales pipeline, invoices, and monthly revenue in one place.<br>
-[Live demo](https://nexcrm-elangabdwl12.vercel.app) · [Code](https://github.com/elangabdwl12/NexCRM)
+<table align="center">
+<tr>
+<td align="center" width="33%"><br>
+<a href="https://flowmind-elangabdwl12.vercel.app"><img src="https://raw.githubusercontent.com/elangabdwl12/FlowMind/main/frontend/public/favicon.svg" width="72" height="72" alt="FlowMind logo" /></a><br><br>
+<b>FlowMind</b><br>AI workflow automation<br><br>
+<a href="https://flowmind-elangabdwl12.vercel.app">Live demo</a> · <a href="https://github.com/elangabdwl12/FlowMind">Code</a><br><br>
+</td>
+<td align="center" width="33%"><br>
+<a href="https://taskflow-elangabdwl12.vercel.app"><img src="https://raw.githubusercontent.com/elangabdwl12/TaskFlow/main/frontend/public/favicon.svg" width="72" height="72" alt="TaskFlow logo" /></a><br><br>
+<b>TaskFlow</b><br>Project management<br><br>
+<a href="https://taskflow-elangabdwl12.vercel.app">Live demo</a> · <a href="https://github.com/elangabdwl12/TaskFlow">Code</a><br><br>
+</td>
+<td align="center" width="33%"><br>
+<a href="https://nexcrm-elangabdwl12.vercel.app"><img src="https://raw.githubusercontent.com/elangabdwl12/NexCRM/main/frontend/public/favicon.svg" width="72" height="72" alt="NexCRM logo" /></a><br><br>
+<b>NexCRM</b><br>CRM for sales teams<br><br>
+<a href="https://nexcrm-elangabdwl12.vercel.app">Live demo</a> · <a href="https://github.com/elangabdwl12/NexCRM">Code</a><br><br>
+</td>
+</tr>
+</table>
 
 ### Tech stack
 
